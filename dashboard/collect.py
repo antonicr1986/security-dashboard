@@ -4,6 +4,7 @@ from dataclasses import dataclass, field
 from .kpis import (
     PRIVATE,
     SECRET_SOURCE,
+    accepted_code_scanning_risks,
     accepted_risks,
     action_pinning,
     declares_permissions,
@@ -28,7 +29,7 @@ class RepoData:
     alerts: dict = field(default_factory=dict)  # fuente -> lista de Alert, o None si no disponible
     controls: dict = field(default_factory=dict)  # control -> bool
     supply_chain: dict = field(default_factory=dict)  # actions fijadas y permisos de los workflows
-    accepted: list = field(default_factory=list)  # alertas de Dependabot descartadas a mano
+    accepted: list = field(default_factory=list)  # alertas de Dependabot y CodeQL descartadas a mano
     update_prs: list | None = None  # fecha de cada PR abierta de Dependabot, o None si no disponible
 
     @property
@@ -52,7 +53,9 @@ def collect_repo(client, name):
         raw = client.get_list(f"/repos/{name}/{endpoint}")
         alerts[source] = None if raw is None else [convert(item) for item in raw]
         if source == "dependabot" and raw:
-            accepted = accepted_risks(raw)
+            accepted += accepted_risks(raw)
+        if source == "code-scanning" and raw:
+            accepted += accepted_code_scanning_risks(raw)
 
     workflows = client.get_list(f"/repos/{name}/contents/.github/workflows") or []
     files = {

@@ -33,13 +33,17 @@ _SHA = re.compile(r"[0-9a-f]{40}")
 _DIGEST = re.compile(r"sha256:[0-9a-f]{64}")
 _PERMISSIONS = re.compile(r"^permissions:", re.MULTILINE)
 
-# Motivos con los que GitHub deja descartar una alerta de Dependabot.
+# Motivos con los que GitHub deja descartar una alerta: los cinco primeros son
+# de Dependabot y los tres ultimos de code scanning (CodeQL).
 DISMISS_REASONS = {
     "fix_started": "corrección en curso",
     "inaccurate": "alerta incorrecta",
     "no_bandwidth": "sin capacidad para corregirla",
     "not_used": "código vulnerable no usado",
     "tolerable_risk": "riesgo tolerable",
+    "false positive": "falso positivo",
+    "won't fix": "no se corregirá",
+    "used in tests": "solo en tests",
 }
 
 
@@ -213,6 +217,28 @@ def accepted_risks(raw_dependabot_alerts):
         risks.append(
             {
                 "package": ((raw.get("dependency") or {}).get("package") or {}).get("name") or "?",
+                "severity": severity if severity in SEVERITIES else "low",
+                "reason": raw.get("dismissed_reason") or "",
+                "comment": (raw.get("dismissed_comment") or "").strip(),
+            }
+        )
+    return risks
+
+
+def accepted_code_scanning_risks(raw_code_scanning_alerts):
+    """Alertas de code scanning (CodeQL) descartadas a mano: tambien son riesgos aceptados.
+
+    En lugar del paquete se guarda la regla (p. ej. js/clear-text-storage-of-sensitive-data).
+    """
+    risks = []
+    for raw in raw_code_scanning_alerts:
+        if raw.get("state") != "dismissed":
+            continue
+        rule = raw.get("rule") or {}
+        severity = rule.get("security_severity_level") or _FALLBACK_SEVERITY.get(rule.get("severity"), "low")
+        risks.append(
+            {
+                "package": rule.get("id") or "?",
                 "severity": severity if severity in SEVERITIES else "low",
                 "reason": raw.get("dismissed_reason") or "",
                 "comment": (raw.get("dismissed_comment") or "").strip(),

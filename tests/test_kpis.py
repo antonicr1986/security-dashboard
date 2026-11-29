@@ -2,6 +2,7 @@ import unittest
 from datetime import datetime, timezone
 
 from dashboard.kpis import (
+    accepted_code_scanning_risks,
     accepted_risks,
     action_pinning,
     declares_permissions,
@@ -225,6 +226,31 @@ class AcceptedRiskTests(unittest.TestCase):
             [
                 {"package": "minimatch", "severity": "medium", "reason": "not_used", "comment": "Solo desarrollo"},
                 {"package": "?", "severity": "low", "reason": "tolerable_risk", "comment": ""},
+            ],
+        )
+
+    def test_manually_dismissed_codeql_alerts_are_accepted_risks_too(self):
+        raw = [
+            {"state": "open", "rule": {"id": "js/xss", "security_severity_level": "high"}},
+            {"state": "fixed", "rule": {"id": "js/sql", "security_severity_level": "critical"}},
+            {
+                "state": "dismissed",
+                "dismissed_reason": "won't fix",
+                "dismissed_comment": " Token de dispositivo: solo salta el MFA ",
+                "rule": {"id": "js/clear-text-storage-of-sensitive-data", "security_severity_level": "high"},
+            },
+            {"state": "dismissed", "dismissed_reason": "false positive", "rule": {"id": "js/x", "severity": "warning"}},
+        ]
+        self.assertEqual(
+            accepted_code_scanning_risks(raw),
+            [
+                {
+                    "package": "js/clear-text-storage-of-sensitive-data",
+                    "severity": "high",
+                    "reason": "won't fix",
+                    "comment": "Token de dispositivo: solo salta el MFA",
+                },
+                {"package": "js/x", "severity": "medium", "reason": "false positive", "comment": ""},
             ],
         )
 
