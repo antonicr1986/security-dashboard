@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T17:27:35+00:00",
+  "generated_at": "2026-11-29T23:49:18+00:00",
   "repos": [
     {
       "name": "antonicr1986/FinanceTracker",
       "open": {
         "critical": 0,
         "high": 0,
-        "medium": 1,
+        "medium": 0,
         "low": 0
       },
       "secrets": 0,
@@ -207,13 +207,13 @@
     "open": {
       "critical": 0,
       "high": 0,
-      "medium": 1,
+      "medium": 0,
       "low": 0
     },
     "secrets": 0,
-    "mttr_days": 2.4,
-    "closed_alerts": 141,
-    "oldest_open_days": 8,
+    "mttr_days": 2.5,
+    "closed_alerts": 142,
+    "oldest_open_days": null,
     "control_coverage_pct": 100,
     "coverage_by_control": {
       "SAST": 100,
@@ -247,8 +247,8 @@
         "overdue_open": 0
       },
       "medium": {
-        "within": 56,
-        "total": 56,
+        "within": 57,
+        "total": 57,
         "overdue_open": 0
       },
       "low": {
@@ -257,8 +257,8 @@
         "overdue_open": 0
       }
     },
-    "sla_within": 140,
-    "sla_total": 141,
+    "sla_within": 141,
+    "sla_total": 142,
     "sla_pct": 99,
     "sla_overdue_open": 0,
     "update_pr_max_days": 30,

@@ -1,6 +1,6 @@
 # Informe de seguridad
 
-Generado: 2026-11-29T17:27:35+00:00 · Repos analizados: 5
+Generado: 2026-11-29T23:49:18+00:00 · Repos analizados: 5
 
 ## Quality gate
 
@@ -10,11 +10,11 @@ Generado: 2026-11-29T17:27:35+00:00 · Repos analizados: 5
 
 | KPI | Valor |
 |---|---|
-| Vulnerabilidades abiertas (crítica / alta / media / baja) | 0 / 0 / 1 / 0 |
+| Vulnerabilidades abiertas (crítica / alta / media / baja) | 0 / 0 / 0 / 0 |
 | Secretos expuestos abiertos | 0 |
-| Tiempo medio de resolución | 2.4 días (n=141) |
-| Alerta abierta más antigua | 8 días |
-| Alertas resueltas en plazo (SLA) | 99 % (140 de 141) |
+| Tiempo medio de resolución | 2.5 días (n=142) |
+| Alerta abierta más antigua | ninguna abierta |
+| Alertas resueltas en plazo (SLA) | 99 % (141 de 142) |
 | PRs de Dependabot pendientes | 0 |
 | Cobertura de controles de seguridad | 100 % |
 | Actions fijadas por SHA | 100 % (75 de 75) |
@@ -25,7 +25,7 @@ Generado: 2026-11-29T17:27:35+00:00 · Repos analizados: 5
 
 | Repo | Crítica | Alta | Media | Baja | Secretos |
 |---|---|---|---|---|---|
-| antonicr1986/FinanceTracker | 0 | 0 | 1 | 0 | 0 |
+| antonicr1986/FinanceTracker | 0 | 0 | 0 | 0 | 0 |
 | antonicr1986/financetracker-web | 0 | 0 | 0 | 0 | 0 |
 | antonicr1986/financetracker-android | 0 | 0 | 0 | 0 | 0 |
 | antonicr1986/financetracker-desktop | 0 | 0 | 0 | 0 | 0 |
@@ -39,7 +39,7 @@ Días máximos para corregir una alerta según su severidad. Una alerta abierta 
 |---|---|---|---|
 | Crítica | 7 días | 9 de 10 (90 %) | 0 |
 | Alta | 30 días | 70 de 70 (100 %) | 0 |
-| Media | 90 días | 56 de 56 (100 %) | 0 |
+| Media | 90 días | 57 de 57 (100 %) | 0 |
 | Baja | 180 días | 5 de 5 (100 %) | 0 |
 
 ## Controles por repo
@@ -104,7 +104,7 @@ Fuente no habilitada en el repo o sin permiso en el token (cuenta como 0 alertas
 
 | Fecha | Crítica | Alta | Media | Baja | Secretos | Cobertura | Actions por SHA | Riesgos aceptados | En plazo (SLA) | PRs pendientes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | 0 | 0 | 1 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
+| 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
 | 2026-11-23 | 0 | 1 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 0 |
 | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
 | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 1 |
