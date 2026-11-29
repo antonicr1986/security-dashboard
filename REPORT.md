@@ -1,6 +1,6 @@
 # Informe de seguridad
 
-Generado: 2026-11-29T17:14:08+00:00 · Repos analizados: 5
+Generado: 2026-11-29T17:27:35+00:00 · Repos analizados: 5
 
 ## Quality gate
 
@@ -19,7 +19,7 @@ Generado: 2026-11-29T17:14:08+00:00 · Repos analizados: 5
 | Cobertura de controles de seguridad | 100 % |
 | Actions fijadas por SHA | 100 % (75 de 75) |
 | Workflows con permisos mínimos declarados | 100 % |
-| Riesgos aceptados (alertas descartadas a mano) | 7 |
+| Riesgos aceptados (alertas descartadas a mano) | 8 |
 
 ## Alertas abiertas por repo
 
@@ -85,6 +85,7 @@ PRs abiertas por Dependabot sin fusionar. Fijar versiones solo es seguro si lueg
 
 📝 Alertas de Dependabot descartadas a mano. No cuentan como abiertas, pero siguen sin corregir: cada una necesita un motivo y una justificación escrita.
 
+- antonicr1986/financetracker-web: 1 alerta (alta) · no se corregirá · ✅ justificada
 - antonicr1986/financetracker-android: 1 alerta (alta) · código vulnerable no usado · ✅ justificada
 - antonicr1986/financetracker-android: 1 alerta (alta) · código vulnerable no usado · ✅ justificada
 - antonicr1986/financetracker-android: 1 alerta (crítica) · código vulnerable no usado · ✅ justificada
@@ -103,7 +104,7 @@ Fuente no habilitada en el repo o sin permiso en el token (cuenta como 0 alertas
 
 | Fecha | Crítica | Alta | Media | Baja | Secretos | Cobertura | Actions por SHA | Riesgos aceptados | En plazo (SLA) | PRs pendientes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | 0 | 0 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 0 |
+| 2026-11-29 | 0 | 0 | 1 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
 | 2026-11-23 | 0 | 1 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 0 |
 | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
 | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 1 |

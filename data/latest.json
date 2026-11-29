@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:14:08+00:00",
+  "generated_at": "2026-11-29T17:27:35+00:00",
   "repos": [
     {
       "name": "antonicr1986/FinanceTracker",
@@ -56,7 +56,13 @@
         "workflows_total": 2,
         "without_permissions": []
       },
-      "accepted": [],
+      "accepted": [
+        {
+          "severity": "high",
+          "reason": "won't fix",
+          "justified": true
+        }
+      ],
       "update_prs": {
         "open": 0,
         "oldest_days": null,
@@ -221,7 +227,7 @@
     "actions_pinned_pct": 100,
     "workflows_total": 13,
     "workflows_with_permissions_pct": 100,
-    "accepted_risks": 7,
+    "accepted_risks": 8,
     "accepted_without_comment": 0,
     "sla_days": {
       "critical": 7,
