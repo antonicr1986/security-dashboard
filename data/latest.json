@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T18:09:31+00:00",
+  "generated_at": "2026-11-29T17:14:08+00:00",
   "repos": [
     {
       "name": "antonicr1986/FinanceTracker",
@@ -19,8 +19,8 @@
       },
       "unavailable": [],
       "supply_chain": {
-        "actions_pinned": 27,
-        "actions_total": 27,
+        "actions_pinned": 29,
+        "actions_total": 29,
         "unpinned": [],
         "workflows_total": 4,
         "without_permissions": []
@@ -36,7 +36,7 @@
       "name": "antonicr1986/financetracker-web",
       "open": {
         "critical": 0,
-        "high": 1,
+        "high": 0,
         "medium": 0,
         "low": 0
       },
@@ -143,8 +143,8 @@
       },
       "unavailable": [],
       "supply_chain": {
-        "actions_pinned": 11,
-        "actions_total": 11,
+        "actions_pinned": 12,
+        "actions_total": 12,
         "unpinned": [],
         "workflows_total": 3,
         "without_permissions": []
@@ -200,14 +200,14 @@
   "totals": {
     "open": {
       "critical": 0,
-      "high": 1,
+      "high": 0,
       "medium": 1,
       "low": 0
     },
     "secrets": 0,
     "mttr_days": 2.4,
     "closed_alerts": 141,
-    "oldest_open_days": 5,
+    "oldest_open_days": 8,
     "control_coverage_pct": 100,
     "coverage_by_control": {
       "SAST": 100,
@@ -216,8 +216,8 @@
       "Contenedores/IaC": 100,
       "DAST": 100
     },
-    "actions_pinned": 72,
-    "actions_total": 72,
+    "actions_pinned": 75,
+    "actions_total": 75,
     "actions_pinned_pct": 100,
     "workflows_total": 13,
     "workflows_with_permissions_pct": 100,
@@ -269,8 +269,6 @@
       "workflows_without_permissions": 0,
       "accepted_without_comment": 0
     },
-    "failures": [
-      "high: 1 abiertas (m\u00e1ximo 0)"
-    ]
+    "failures": []
   }
 }

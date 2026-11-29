@@ -1,25 +1,23 @@
 # Informe de seguridad
 
-Generado: 2026-11-23T18:09:31+00:00 · Repos analizados: 5
+Generado: 2026-11-29T17:14:08+00:00 · Repos analizados: 5
 
 ## Quality gate
 
-❌ **NO SUPERADO**
-
-- high: 1 abiertas (máximo 0)
+✅ **SUPERADO**
 
 ## KPIs
 
 | KPI | Valor |
 |---|---|
-| Vulnerabilidades abiertas (crítica / alta / media / baja) | 0 / 1 / 1 / 0 |
+| Vulnerabilidades abiertas (crítica / alta / media / baja) | 0 / 0 / 1 / 0 |
 | Secretos expuestos abiertos | 0 |
 | Tiempo medio de resolución | 2.4 días (n=141) |
-| Alerta abierta más antigua | 5 días |
+| Alerta abierta más antigua | 8 días |
 | Alertas resueltas en plazo (SLA) | 99 % (140 de 141) |
 | PRs de Dependabot pendientes | 0 |
 | Cobertura de controles de seguridad | 100 % |
-| Actions fijadas por SHA | 100 % (72 de 72) |
+| Actions fijadas por SHA | 100 % (75 de 75) |
 | Workflows con permisos mínimos declarados | 100 % |
 | Riesgos aceptados (alertas descartadas a mano) | 7 |
 
@@ -28,7 +26,7 @@ Generado: 2026-11-23T18:09:31+00:00 · Repos analizados: 5
 | Repo | Crítica | Alta | Media | Baja | Secretos |
 |---|---|---|---|---|---|
 | antonicr1986/FinanceTracker | 0 | 0 | 1 | 0 | 0 |
-| antonicr1986/financetracker-web | 0 | 1 | 0 | 0 | 0 |
+| antonicr1986/financetracker-web | 0 | 0 | 0 | 0 | 0 |
 | antonicr1986/financetracker-android | 0 | 0 | 0 | 0 | 0 |
 | antonicr1986/financetracker-desktop | 0 | 0 | 0 | 0 | 0 |
 | antonicr1986/antonio-cv | 0 | 0 | 0 | 0 | 0 |
@@ -61,10 +59,10 @@ Higiene de los workflows de GitHub Actions de cada repo.
 
 | Repo | Actions fijadas por SHA | Workflows con `permissions:` |
 |---|---|---|
-| antonicr1986/FinanceTracker | ✅ 27 de 27 | ✅ 4 de 4 |
+| antonicr1986/FinanceTracker | ✅ 29 de 29 | ✅ 4 de 4 |
 | antonicr1986/financetracker-web | ✅ 7 de 7 | ✅ 2 de 2 |
 | antonicr1986/financetracker-android | ✅ 15 de 15 | ✅ 3 de 3 |
-| antonicr1986/financetracker-desktop | ✅ 11 de 11 | ✅ 3 de 3 |
+| antonicr1986/financetracker-desktop | ✅ 12 de 12 | ✅ 3 de 3 |
 | antonicr1986/antonio-cv | ✅ 12 de 12 | ✅ 1 de 1 |
 
 ## Actualizaciones pendientes
@@ -105,6 +103,7 @@ Fuente no habilitada en el repo o sin permiso en el token (cuenta como 0 alertas
 
 | Fecha | Crítica | Alta | Media | Baja | Secretos | Cobertura | Actions por SHA | Riesgos aceptados | En plazo (SLA) | PRs pendientes |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-29 | 0 | 0 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 0 |
 | 2026-11-23 | 0 | 1 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 0 |
 | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
 | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 1 |
