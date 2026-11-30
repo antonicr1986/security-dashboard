@@ -1,6 +1,6 @@
 # Informe de seguridad
 
-Generado: 2026-11-29T23:49:18+00:00 · Repos analizados: 5
+Generado: 2026-11-30T19:14:04+00:00 · Repos analizados: 5
 
 ## Quality gate
 
@@ -104,6 +104,7 @@ Fuente no habilitada en el repo o sin permiso en el token (cuenta como 0 alertas
 
 | Fecha | Crítica | Alta | Media | Baja | Secretos | Cobertura | Actions por SHA | Riesgos aceptados | En plazo (SLA) | PRs pendientes |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
 | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
 | 2026-11-23 | 0 | 1 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 0 |
 | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
