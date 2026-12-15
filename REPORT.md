@@ -1,35 +1,37 @@
 # Informe de seguridad
 
-Generado: 2026-11-30T19:14:04+00:00 · Repos analizados: 5
+Generado: 2026-12-15T01:44:24+00:00 · Repos analizados: 5
 
 ## Quality gate
 
-✅ **SUPERADO**
+❌ **NO SUPERADO**
+
+- high: 4 abiertas (máximo 0)
 
 ## KPIs
 
 | KPI | Valor |
 |---|---|
-| Vulnerabilidades abiertas (crítica / alta / media / baja) | 0 / 0 / 0 / 0 |
+| Vulnerabilidades abiertas (crítica / alta / media / baja) | 0 / 4 / 2 / 0 |
 | Secretos expuestos abiertos | 0 |
-| Tiempo medio de resolución | 2.5 días (n=142) |
-| Alerta abierta más antigua | ninguna abierta |
-| Alertas resueltas en plazo (SLA) | 99 % (141 de 142) |
-| PRs de Dependabot pendientes | 0 |
+| Tiempo medio de resolución | 2.6 días (n=146) |
+| Alerta abierta más antigua | 11 días |
+| Alertas resueltas en plazo (SLA) | 99 % (144 de 146) |
+| PRs de Dependabot pendientes | 3 · la más antigua, 13 días |
 | Cobertura de controles de seguridad | 100 % |
 | Actions fijadas por SHA | 100 % (75 de 75) |
 | Workflows con permisos mínimos declarados | 100 % |
-| Riesgos aceptados (alertas descartadas a mano) | 8 |
+| Riesgos aceptados (alertas descartadas a mano) | 7 |
 
 ## Alertas abiertas por repo
 
 | Repo | Crítica | Alta | Media | Baja | Secretos |
 |---|---|---|---|---|---|
-| antonicr1986/FinanceTracker | 0 | 0 | 0 | 0 | 0 |
+| antonicr1986/FinanceTracker | 0 | 1 | 1 | 0 | 0 |
 | antonicr1986/financetracker-web | 0 | 0 | 0 | 0 | 0 |
-| antonicr1986/financetracker-android | 0 | 0 | 0 | 0 | 0 |
+| antonicr1986/financetracker-android | 0 | 1 | 0 | 0 | 0 |
 | antonicr1986/financetracker-desktop | 0 | 0 | 0 | 0 | 0 |
-| antonicr1986/antonio-cv | 0 | 0 | 0 | 0 | 0 |
+| antonicr1986/antonio-cv | 0 | 2 | 1 | 0 | 0 |
 
 ## Plazos de corrección (SLA)
 
@@ -37,10 +39,10 @@ Días máximos para corregir una alerta según su severidad. Una alerta abierta 
 
 | Severidad | Plazo | Resueltas en plazo | Abiertas fuera de plazo |
 |---|---|---|---|
-| Crítica | 7 días | 9 de 10 (90 %) | 0 |
-| Alta | 30 días | 70 de 70 (100 %) | 0 |
+| Crítica | 7 días | 9 de 11 (82 %) | 0 |
+| Alta | 30 días | 72 de 72 (100 %) | 0 |
 | Media | 90 días | 57 de 57 (100 %) | 0 |
-| Baja | 180 días | 5 de 5 (100 %) | 0 |
+| Baja | 180 días | 6 de 6 (100 %) | 0 |
 
 ## Controles por repo
 
@@ -71,11 +73,11 @@ PRs abiertas por Dependabot sin fusionar. Fijar versiones solo es seguro si lueg
 
 | Repo | PRs abiertas | La más antigua | Fuera de plazo |
 |---|---|---|---|
-| antonicr1986/FinanceTracker | 0 | — | 0 |
+| antonicr1986/FinanceTracker | 1 | 2 días | 0 |
 | antonicr1986/financetracker-web | 0 | — | 0 |
 | antonicr1986/financetracker-android | 0 | — | 0 |
 | antonicr1986/financetracker-desktop | 0 | — | 0 |
-| antonicr1986/antonio-cv | 0 | — | 0 |
+| antonicr1986/antonio-cv | 2 | 13 días | 0 |
 
 ## Riesgos aceptados
 
@@ -86,7 +88,6 @@ PRs abiertas por Dependabot sin fusionar. Fijar versiones solo es seguro si lueg
 📝 Alertas de Dependabot descartadas a mano. No cuentan como abiertas, pero siguen sin corregir: cada una necesita un motivo y una justificación escrita.
 
 - antonicr1986/financetracker-web: 1 alerta (alta) · no se corregirá · ✅ justificada
-- antonicr1986/financetracker-android: 1 alerta (alta) · código vulnerable no usado · ✅ justificada
 - antonicr1986/financetracker-android: 1 alerta (alta) · código vulnerable no usado · ✅ justificada
 - antonicr1986/financetracker-android: 1 alerta (crítica) · código vulnerable no usado · ✅ justificada
 - antonicr1986/financetracker-android: 1 alerta (media) · código vulnerable no usado · ✅ justificada
@@ -104,6 +105,7 @@ Fuente no habilitada en el repo o sin permiso en el token (cuenta como 0 alertas
 
 | Fecha | Crítica | Alta | Media | Baja | Secretos | Cobertura | Actions por SHA | Riesgos aceptados | En plazo (SLA) | PRs pendientes |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-15 | 0 | 4 | 2 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 3 |
 | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
 | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
 | 2026-11-23 | 0 | 1 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 0 |

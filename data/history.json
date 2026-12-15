@@ -72,5 +72,18 @@
     "accepted_risks": 8,
     "sla_pct": 99,
     "update_prs": 0
+  },
+  {
+    "date": "2026-12-15",
+    "critical": 0,
+    "high": 4,
+    "medium": 2,
+    "low": 0,
+    "secrets": 0,
+    "coverage_pct": 100,
+    "actions_pinned_pct": 100,
+    "accepted_risks": 7,
+    "sla_pct": 99,
+    "update_prs": 3
   }
 ]
