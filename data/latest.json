@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T01:44:24+00:00",
+  "generated_at": "2026-12-16T00:21:21+00:00",
   "repos": [
     {
       "name": "antonicr1986/FinanceTracker",
       "open": {
         "critical": 0,
-        "high": 1,
-        "medium": 1,
+        "high": 0,
+        "medium": 0,
         "low": 0
       },
       "secrets": 0,
@@ -27,8 +27,8 @@
       },
       "accepted": [],
       "update_prs": {
-        "open": 1,
-        "oldest_days": 2,
+        "open": 0,
+        "oldest_days": null,
         "stale": 0
       }
     },
@@ -73,7 +73,7 @@
       "name": "antonicr1986/financetracker-android",
       "open": {
         "critical": 0,
-        "high": 1,
+        "high": 0,
         "medium": 0,
         "low": 0
       },
@@ -94,6 +94,11 @@
         "without_permissions": []
       },
       "accepted": [
+        {
+          "severity": "high",
+          "reason": "not_used",
+          "justified": true
+        },
         {
           "severity": "high",
           "reason": "not_used",
@@ -121,8 +126,8 @@
         }
       ],
       "update_prs": {
-        "open": 0,
-        "oldest_days": null,
+        "open": 1,
+        "oldest_days": 0,
         "stale": 0
       }
     },
@@ -161,7 +166,7 @@
       "name": "antonicr1986/antonio-cv",
       "open": {
         "critical": 0,
-        "high": 2,
+        "high": 0,
         "medium": 1,
         "low": 0
       },
@@ -192,8 +197,8 @@
         }
       ],
       "update_prs": {
-        "open": 2,
-        "oldest_days": 13,
+        "open": 0,
+        "oldest_days": null,
         "stale": 0
       }
     }
@@ -201,14 +206,14 @@
   "totals": {
     "open": {
       "critical": 0,
-      "high": 4,
-      "medium": 2,
+      "high": 0,
+      "medium": 1,
       "low": 0
     },
     "secrets": 0,
-    "mttr_days": 2.6,
-    "closed_alerts": 146,
-    "oldest_open_days": 11,
+    "mttr_days": 2.5,
+    "closed_alerts": 158,
+    "oldest_open_days": 4,
     "control_coverage_pct": 100,
     "coverage_by_control": {
       "SAST": 100,
@@ -222,7 +227,7 @@
     "actions_pinned_pct": 100,
     "workflows_total": 13,
     "workflows_with_permissions_pct": 100,
-    "accepted_risks": 7,
+    "accepted_risks": 8,
     "accepted_without_comment": 0,
     "sla_days": {
       "critical": 7,
@@ -237,13 +242,13 @@
         "overdue_open": 0
       },
       "high": {
-        "within": 72,
-        "total": 72,
+        "within": 81,
+        "total": 81,
         "overdue_open": 0
       },
       "medium": {
-        "within": 57,
-        "total": 57,
+        "within": 60,
+        "total": 60,
         "overdue_open": 0
       },
       "low": {
@@ -252,14 +257,14 @@
         "overdue_open": 0
       }
     },
-    "sla_within": 144,
-    "sla_total": 146,
+    "sla_within": 156,
+    "sla_total": 158,
     "sla_pct": 99,
     "sla_overdue_open": 0,
     "update_pr_max_days": 30,
-    "update_prs_open": 3,
+    "update_prs_open": 1,
     "update_prs_stale": 0,
-    "update_prs_oldest_days": 13
+    "update_prs_oldest_days": 0
   },
   "gate": {
     "limits": {
@@ -270,8 +275,6 @@
       "workflows_without_permissions": 0,
       "accepted_without_comment": 0
     },
-    "failures": [
-      "high: 4 abiertas (m\u00e1ximo 0)"
-    ]
+    "failures": []
   }
 }
