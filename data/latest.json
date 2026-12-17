@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:39:03+00:00",
+  "generated_at": "2026-12-17T16:47:50+00:00",
   "repos": [
     {
       "name": "antonicr1986/FinanceTracker",
@@ -165,7 +165,7 @@
     {
       "name": "antonicr1986/antonio-cv",
       "open": {
-        "critical": 1,
+        "critical": 0,
         "high": 0,
         "medium": 1,
         "low": 0
@@ -197,22 +197,22 @@
         }
       ],
       "update_prs": {
-        "open": 1,
-        "oldest_days": 0,
+        "open": 0,
+        "oldest_days": null,
         "stale": 0
       }
     }
   ],
   "totals": {
     "open": {
-      "critical": 1,
+      "critical": 0,
       "high": 0,
       "medium": 1,
       "low": 0
     },
     "secrets": 0,
-    "mttr_days": 2.5,
-    "closed_alerts": 158,
+    "mttr_days": 2.4,
+    "closed_alerts": 159,
     "oldest_open_days": 5,
     "control_coverage_pct": 100,
     "coverage_by_control": {
@@ -237,8 +237,8 @@
     },
     "sla": {
       "critical": {
-        "within": 9,
-        "total": 11,
+        "within": 10,
+        "total": 12,
         "overdue_open": 0
       },
       "high": {
@@ -257,12 +257,12 @@
         "overdue_open": 0
       }
     },
-    "sla_within": 156,
-    "sla_total": 158,
+    "sla_within": 157,
+    "sla_total": 159,
     "sla_pct": 99,
     "sla_overdue_open": 0,
     "update_pr_max_days": 30,
-    "update_prs_open": 2,
+    "update_prs_open": 1,
     "update_prs_stale": 0,
     "update_prs_oldest_days": 1
   },
@@ -275,8 +275,6 @@
       "workflows_without_permissions": 0,
       "accepted_without_comment": 0
     },
-    "failures": [
-      "critical: 1 abiertas (m\u00e1ximo 0)"
-    ]
+    "failures": []
   }
 }
