@@ -19,6 +19,9 @@ jobs:
       contents: write # solo para guardar REPORT.md y data/ en este repo
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # Siempre el main actual: un "Re-run" usaría el commit viejo y el push chocaría
+          ref: ${{ github.event.repository.default_branch }}
 
       - name: Generar informe y aplicar el quality gate
         env:
