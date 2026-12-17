@@ -1,21 +1,23 @@
 # Informe de seguridad
 
-Generado: 2026-12-16T00:21:21+00:00 · Repos analizados: 5
+Generado: 2026-12-17T16:39:03+00:00 · Repos analizados: 5
 
 ## Quality gate
 
-✅ **SUPERADO**
+❌ **NO SUPERADO**
+
+- critical: 1 abiertas (máximo 0)
 
 ## KPIs
 
 | KPI | Valor |
 |---|---|
-| Vulnerabilidades abiertas (crítica / alta / media / baja) | 0 / 0 / 1 / 0 |
+| Vulnerabilidades abiertas (crítica / alta / media / baja) | 1 / 0 / 1 / 0 |
 | Secretos expuestos abiertos | 0 |
 | Tiempo medio de resolución | 2.5 días (n=158) |
-| Alerta abierta más antigua | 4 días |
+| Alerta abierta más antigua | 5 días |
 | Alertas resueltas en plazo (SLA) | 99 % (156 de 158) |
-| PRs de Dependabot pendientes | 1 · la más antigua, 0 días |
+| PRs de Dependabot pendientes | 2 · la más antigua, 1 días |
 | Cobertura de controles de seguridad | 100 % |
 | Actions fijadas por SHA | 100 % (75 de 75) |
 | Workflows con permisos mínimos declarados | 100 % |
@@ -29,7 +31,7 @@ Generado: 2026-12-16T00:21:21+00:00 · Repos analizados: 5
 | antonicr1986/financetracker-web | 0 | 0 | 0 | 0 | 0 |
 | antonicr1986/financetracker-android | 0 | 0 | 0 | 0 | 0 |
 | antonicr1986/financetracker-desktop | 0 | 0 | 0 | 0 | 0 |
-| antonicr1986/antonio-cv | 0 | 0 | 1 | 0 | 0 |
+| antonicr1986/antonio-cv | 1 | 0 | 1 | 0 | 0 |
 
 ## Plazos de corrección (SLA)
 
@@ -73,9 +75,9 @@ PRs abiertas por Dependabot sin fusionar. Fijar versiones solo es seguro si lueg
 |---|---|---|---|
 | antonicr1986/FinanceTracker | 0 | — | 0 |
 | antonicr1986/financetracker-web | 0 | — | 0 |
-| antonicr1986/financetracker-android | 1 | 0 días | 0 |
+| antonicr1986/financetracker-android | 1 | 1 días | 0 |
 | antonicr1986/financetracker-desktop | 0 | — | 0 |
-| antonicr1986/antonio-cv | 0 | — | 0 |
+| antonicr1986/antonio-cv | 1 | 0 días | 0 |
 
 ## Riesgos aceptados
 
@@ -104,6 +106,7 @@ Fuente no habilitada en el repo o sin permiso en el token (cuenta como 0 alertas
 
 | Fecha | Crítica | Alta | Media | Baja | Secretos | Cobertura | Actions por SHA | Riesgos aceptados | En plazo (SLA) | PRs pendientes |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-17 | 1 | 0 | 1 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 2 |
 | 2026-12-16 | 0 | 0 | 1 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 1 |
 | 2026-12-15 | 0 | 4 | 2 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 3 |
 | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
@@ -111,4 +114,3 @@ Fuente no habilitada en el repo o sin permiso en el token (cuenta como 0 alertas
 | 2026-11-23 | 0 | 1 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 0 |
 | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
 | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 1 |
-| 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 100 % | N/A | N/A | N/A | N/A |
