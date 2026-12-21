@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:47:50+00:00",
+  "generated_at": "2026-12-21T15:21:48+00:00",
   "repos": [
     {
       "name": "antonicr1986/FinanceTracker",
@@ -127,7 +127,7 @@
       ],
       "update_prs": {
         "open": 1,
-        "oldest_days": 1,
+        "oldest_days": 5,
         "stale": 0
       }
     },
@@ -167,7 +167,7 @@
       "open": {
         "critical": 0,
         "high": 0,
-        "medium": 1,
+        "medium": 0,
         "low": 0
       },
       "secrets": 0,
@@ -189,13 +189,7 @@
         "workflows_total": 1,
         "without_permissions": []
       },
-      "accepted": [
-        {
-          "severity": "medium",
-          "reason": "not_used",
-          "justified": true
-        }
-      ],
+      "accepted": [],
       "update_prs": {
         "open": 0,
         "oldest_days": null,
@@ -207,13 +201,13 @@
     "open": {
       "critical": 0,
       "high": 0,
-      "medium": 1,
+      "medium": 0,
       "low": 0
     },
     "secrets": 0,
-    "mttr_days": 2.4,
-    "closed_alerts": 159,
-    "oldest_open_days": 5,
+    "mttr_days": 2.7,
+    "closed_alerts": 161,
+    "oldest_open_days": null,
     "control_coverage_pct": 100,
     "coverage_by_control": {
       "SAST": 100,
@@ -227,7 +221,7 @@
     "actions_pinned_pct": 100,
     "workflows_total": 13,
     "workflows_with_permissions_pct": 100,
-    "accepted_risks": 8,
+    "accepted_risks": 7,
     "accepted_without_comment": 0,
     "sla_days": {
       "critical": 7,
@@ -247,8 +241,8 @@
         "overdue_open": 0
       },
       "medium": {
-        "within": 60,
-        "total": 60,
+        "within": 62,
+        "total": 62,
         "overdue_open": 0
       },
       "low": {
@@ -257,14 +251,14 @@
         "overdue_open": 0
       }
     },
-    "sla_within": 157,
-    "sla_total": 159,
+    "sla_within": 159,
+    "sla_total": 161,
     "sla_pct": 99,
     "sla_overdue_open": 0,
     "update_pr_max_days": 30,
     "update_prs_open": 1,
     "update_prs_stale": 0,
-    "update_prs_oldest_days": 1
+    "update_prs_oldest_days": 5
   },
   "gate": {
     "limits": {

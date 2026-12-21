@@ -1,6 +1,6 @@
 # Informe de seguridad
 
-Generado: 2026-12-17T16:47:50+00:00 · Repos analizados: 5
+Generado: 2026-12-21T15:21:48+00:00 · Repos analizados: 5
 
 ## Quality gate
 
@@ -10,16 +10,16 @@ Generado: 2026-12-17T16:47:50+00:00 · Repos analizados: 5
 
 | KPI | Valor |
 |---|---|
-| Vulnerabilidades abiertas (crítica / alta / media / baja) | 0 / 0 / 1 / 0 |
+| Vulnerabilidades abiertas (crítica / alta / media / baja) | 0 / 0 / 0 / 0 |
 | Secretos expuestos abiertos | 0 |
-| Tiempo medio de resolución | 2.4 días (n=159) |
-| Alerta abierta más antigua | 5 días |
-| Alertas resueltas en plazo (SLA) | 99 % (157 de 159) |
-| PRs de Dependabot pendientes | 1 · la más antigua, 1 días |
+| Tiempo medio de resolución | 2.7 días (n=161) |
+| Alerta abierta más antigua | ninguna abierta |
+| Alertas resueltas en plazo (SLA) | 99 % (159 de 161) |
+| PRs de Dependabot pendientes | 1 · la más antigua, 5 días |
 | Cobertura de controles de seguridad | 100 % |
 | Actions fijadas por SHA | 100 % (75 de 75) |
 | Workflows con permisos mínimos declarados | 100 % |
-| Riesgos aceptados (alertas descartadas a mano) | 8 |
+| Riesgos aceptados (alertas descartadas a mano) | 7 |
 
 ## Alertas abiertas por repo
 
@@ -29,7 +29,7 @@ Generado: 2026-12-17T16:47:50+00:00 · Repos analizados: 5
 | antonicr1986/financetracker-web | 0 | 0 | 0 | 0 | 0 |
 | antonicr1986/financetracker-android | 0 | 0 | 0 | 0 | 0 |
 | antonicr1986/financetracker-desktop | 0 | 0 | 0 | 0 | 0 |
-| antonicr1986/antonio-cv | 0 | 0 | 1 | 0 | 0 |
+| antonicr1986/antonio-cv | 0 | 0 | 0 | 0 | 0 |
 
 ## Plazos de corrección (SLA)
 
@@ -39,7 +39,7 @@ Días máximos para corregir una alerta según su severidad. Una alerta abierta 
 |---|---|---|---|
 | Crítica | 7 días | 10 de 12 (83 %) | 0 |
 | Alta | 30 días | 81 de 81 (100 %) | 0 |
-| Media | 90 días | 60 de 60 (100 %) | 0 |
+| Media | 90 días | 62 de 62 (100 %) | 0 |
 | Baja | 180 días | 6 de 6 (100 %) | 0 |
 
 ## Controles por repo
@@ -73,7 +73,7 @@ PRs abiertas por Dependabot sin fusionar. Fijar versiones solo es seguro si lueg
 |---|---|---|---|
 | antonicr1986/FinanceTracker | 0 | — | 0 |
 | antonicr1986/financetracker-web | 0 | — | 0 |
-| antonicr1986/financetracker-android | 1 | 1 días | 0 |
+| antonicr1986/financetracker-android | 1 | 5 días | 0 |
 | antonicr1986/financetracker-desktop | 0 | — | 0 |
 | antonicr1986/antonio-cv | 0 | — | 0 |
 
@@ -92,7 +92,6 @@ PRs abiertas por Dependabot sin fusionar. Fijar versiones solo es seguro si lueg
 - antonicr1986/financetracker-android: 1 alerta (media) · código vulnerable no usado · ✅ justificada
 - antonicr1986/financetracker-android: 1 alerta (media) · código vulnerable no usado · ✅ justificada
 - antonicr1986/financetracker-android: 1 alerta (media) · código vulnerable no usado · ✅ justificada
-- antonicr1986/antonio-cv: 1 alerta (media) · código vulnerable no usado · ✅ justificada
 
 ## Datos no disponibles
 
@@ -104,6 +103,7 @@ Fuente no habilitada en el repo o sin permiso en el token (cuenta como 0 alertas
 
 | Fecha | Crítica | Alta | Media | Baja | Secretos | Cobertura | Actions por SHA | Riesgos aceptados | En plazo (SLA) | PRs pendientes |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-21 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 1 |
 | 2026-12-17 | 0 | 0 | 1 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 1 |
 | 2026-12-16 | 0 | 0 | 1 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 1 |
 | 2026-12-15 | 0 | 4 | 2 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 3 |
@@ -111,4 +111,3 @@ Fuente no habilitada en el repo o sin permiso en el token (cuenta como 0 alertas
 | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
 | 2026-11-23 | 0 | 1 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 0 |
 | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 100 % | 100 % | 8 | 99 % | 0 |
-| 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 100 % | 100 % | 7 | 99 % | 1 |
